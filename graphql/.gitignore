@@ -2,19 +2,23 @@
 .venv/
 venv/
 
-# Arquivos compilados do Python
-*.pyc
-*.pyo
-__pycache__/
-**/__pycache__/
+# Arquivos gerados
+*.xlsx
 
-# Arquivos de configuração do PyCharm
-.idea/
-
-# Cache
+# Cache Python
 .mypy_cache/
+__pycache__/
+*.py[cod]
 .pytest_cache/
+
+# Configurações locais
+.env
+.env.*
+!.env.example
 
 # Pastas
 logs/
 output/
+
+# VS Code
+.vscode/*.log
