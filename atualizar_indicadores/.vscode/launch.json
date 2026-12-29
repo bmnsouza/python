@@ -2,12 +2,12 @@
   "version": "0.2.0",
   "configurations": [
     {
-      "name": "Executar",
+      "name": "Debug",
       "type": "debugpy",
       "request": "launch",
-      "program": "${workspaceFolder}/investimento.py",
+      "program": "${file}",
       "console": "integratedTerminal",
-      "cwd": "${workspaceFolder}"
+      "purpose": ["debug-in-terminal"]
     }
   ]
 }

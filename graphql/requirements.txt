@@ -5,11 +5,11 @@ flake8
 greenlet
 oracledb
 isort
-locust==2.43.4
-matplotlib==3.10.9
+locust
+matplotlib
 mypy
-orjson==3.11.9
-pandas==3.0.2
+orjson
+pandas
 pydantic
 pydantic-settings
 python-dotenv
@@ -18,5 +18,5 @@ pylint
 pytest
 sqlalchemy[asyncio]
 strawberry-graphql[fastapi]
-tabulate==0.10.0
+tabulate
 uvicorn

@@ -1,0 +1,13 @@
+# Ambiente virtual
+.venv/
+venv/
+
+# Arquivo temporário criado pelo Excel aberto
+~$*
+
+# Logs
+*.log
+
+# Python
+__pycache__/
+*.py[cod]

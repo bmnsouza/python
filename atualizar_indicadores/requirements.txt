@@ -1,0 +1,8 @@
+beautifulsoup4
+black
+flake8
+isort
+openpyxl
+pandas
+requests
+yfinance

@@ -22,5 +22,6 @@
         "--disable=too-many-locals",
         "--disable=too-many-positional-arguments",
         "--disable=unused-argument"
-    ]
+    ],
+    "terminal.integrated.defaultProfile.windows": "PowerShell"
 }
